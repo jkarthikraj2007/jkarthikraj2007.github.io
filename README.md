@@ -37,17 +37,34 @@ I particularly enjoy taking an idea from a problem statement or hackathon concep
 
 ### Web & Application Development
 
-`HTML` · `CSS` · `JavaScript` · `Flutter`
+`HTML` · `CSS` · `JavaScript` · `React` · `TailwindCSS` · `Node.js` · `Express.js` · `FastAPI` · `Flutter`
 
 ### Tools & Technologies
 
-`Git` · `GitHub` · `VS Code` · `Hardhat` · `MetaMask` · `Streamlit` · `Ollama`
+`Git` · `GitHub` · `VS Code` · `SQLite` · `MySQL` · `Hardhat` · `MetaMask` · `Streamlit` · `Ollama`
 
-### Data & AI
+### Data, Vision & AI
 
-`NumPy` · `Pandas` · `scikit-learn`
+`NumPy` · `Pandas` · `scikit-learn` · `OpenCV` · `PyTorch`
 
 ## 🚀 Featured Projects
+
+### BloodSync
+
+A full-stack Blood Bank Management System built for hospital and blood bank workflows (**WAD SEE 2026 — REVA University**), featuring atomic FIFO blood dispatch, ABO/Rh compatibility checks, 90-day donor cooldown enforcement, and donation camp management.
+
+**Technologies:** Node.js · Express.js · SQLite · HTML5 · CSS3 · JavaScript  
+**Live Demo:** [https://bloodsync-wad.vercel.app](https://bloodsync-wad.vercel.app)
+
+---
+
+### PixelProof
+
+A multi-modal digital image forensics web application combining five classical signal-processing methods (ELA, EXIF fingerprinting, sensor noise variance, SIFT/ORB + DBSCAN copy-move detection, and JPEG ghost curves) with an optional PyTorch ELA-CNN to detect image tampering.
+
+**Technologies:** Python · FastAPI · React 19 · TailwindCSS · OpenCV · PyTorch · Streamlit
+
+---
 
 ### SafarSmart
 
